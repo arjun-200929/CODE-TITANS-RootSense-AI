@@ -1,0 +1,14 @@
+# Secret API keys
+.env
+
+# Python environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local logs
+*.log
+application_logs.jsonl
+investigation_audit.jsonl
