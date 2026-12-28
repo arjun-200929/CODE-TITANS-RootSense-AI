@@ -61,3 +61,27 @@ testing and maintaining the submitted code.
 - Exact root causes are not always confirmed.
 - Tool selection is currently rule-based.
 - Production platform connectors are not implemented.
+- ## Level 2 AI Usage
+
+Level 2 uses Python-based rule logic for
+remediation recommendations and risk assessment.
+
+Google Gemini supports incident diagnosis.
+
+The system generates human approval packages.
+
+No automatic remediation is executed.
+
+## Level 2 Safety
+
+- Read-only investigation
+- Human approval required
+- Insufficient evidence blocks approval
+- No automatic system changes
+
+## Usage Metrics
+
+Gemini model: Pending verification
+Total tokens: Not measured
+Total API calls: Not measured
+Tool calls: Not measured
